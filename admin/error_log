@@ -1,0 +1,816 @@
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[26-Jan-2025 13:20:06 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[22-Feb-2025 12:29:40 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[22-Feb-2025 12:44:33 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[22-Feb-2025 12:44:33 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[13-Mar-2025 13:28:53 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[13-Mar-2025 13:28:53 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[13-Mar-2025 13:30:27 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[13-Mar-2025 13:30:27 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Mar-2025 14:42:35 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[14-Mar-2025 14:42:35 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[15-Mar-2025 12:15:34 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[15-Mar-2025 12:15:34 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[20-Mar-2025 13:04:38 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[20-Mar-2025 13:04:38 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[20-Mar-2025 13:11:34 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[20-Mar-2025 13:11:34 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[25-Mar-2025 12:18:28 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[25-Mar-2025 12:18:28 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[25-Mar-2025 12:28:35 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[25-Mar-2025 12:28:35 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[25-Mar-2025 12:55:45 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[25-Mar-2025 12:55:45 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[24-Apr-2025 10:15:02 Asia/Dhaka] PHP Warning:  Undefined variable $cw in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3972
+[24-Apr-2025 10:15:02 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:22:44 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[27-Sep-2025 15:22:45 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[27-Sep-2025 15:22:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/certificate.php on line 31
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[27-Sep-2025 15:23:02 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[27-Sep-2025 15:52:27 Asia/Dhaka] PHP Warning:  Uninitialized string offset 0 in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Image/ImageProcessor.php on line 546
+[27-Sep-2025 15:52:27 Asia/Dhaka] PHP Warning:  Uninitialized string offset 1 in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Image/ImageProcessor.php on line 546
+[27-Sep-2025 15:52:27 Asia/Dhaka] PHP Warning:  Uninitialized string offset 2 in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Image/ImageProcessor.php on line 546
+[27-Sep-2025 15:52:27 Asia/Dhaka] PHP Warning:  Uninitialized string offset 3 in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Image/ImageProcessor.php on line 546
+[27-Sep-2025 15:52:35 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[27-Sep-2025 15:52:35 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[27-Sep-2025 16:32:33 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[27-Sep-2025 16:32:33 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[28-Sep-2025 13:17:31 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[29-Sep-2025 13:19:46 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[29-Sep-2025 13:19:46 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[29-Sep-2025 22:05:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[01-Oct-2025 16:06:35 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[02-Oct-2025 09:59:32 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[04-Oct-2025 10:05:37 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'khundakerobaidul125@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[04-Oct-2025 10:06:21 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'khundakerobaidul125@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[04-Oct-2025 15:37:29 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[07-Oct-2025 09:38:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sumon@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 09:38:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sumon@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 09:38:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sumon@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 09:38:43 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sumon@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 09:38:43 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sumon@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[07-Oct-2025 12:13:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[07-Oct-2025 14:20:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[07-Oct-2025 14:41:08 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'imranmd545@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 14:41:57 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'imranmd545@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[07-Oct-2025 14:42:35 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'imranmd545@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[08-Oct-2025 08:54:53 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[08-Oct-2025 08:54:53 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[26-Oct-2025 17:00:30 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'HOSSEN456@GMAIL.COM' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[26-Oct-2025 17:13:33 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[26-Oct-2025 17:13:33 Asia/Dhaka] PHP Warning:  unlink(certificate_with_info2.png): No such file or directory in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 285
+[29-Oct-2025 14:57:27 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'arif25@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[29-Oct-2025 14:57:28 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'arif25@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[29-Oct-2025 14:57:28 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'arif25@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[29-Oct-2025 14:57:28 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'arif25@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[29-Oct-2025 14:57:28 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'arif25@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[11-Nov-2025 11:59:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[11-Nov-2025 11:59:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[11-Nov-2025 11:59:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[11-Nov-2025 11:59:58 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[11-Nov-2025 11:59:59 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[11-Nov-2025 12:36:02 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'miah145@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[16-Nov-2025 10:36:03 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[27-Nov-2025 16:07:16 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/certificate.php on line 31
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[28-Nov-2025 08:40:42 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[30-Nov-2025 11:12:18 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'souravkhanvai7@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[30-Nov-2025 11:13:32 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'souravkhanvai7@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[04-Jan-2026 11:58:31 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[09-Jan-2026 12:51:49 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[09-Jan-2026 13:12:05 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'souravkhanvai7@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[09-Jan-2026 13:35:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'souravkhanvai7@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query()
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[05-Feb-2026 12:46:34 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[05-Feb-2026 13:30:14 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[17-Feb-2026 18:20:18 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[24-Feb-2026 15:59:25 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[10-Mar-2026 13:46:40 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sifatullah67664@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[10-Mar-2026 13:46:57 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sifatullah67664@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[27-Mar-2026 17:42:00 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[05-Apr-2026 15:09:35 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[06-Apr-2026 13:03:12 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[07-Apr-2026 12:31:41 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[09-May-2026 11:46:43 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[23-May-2026 10:42:04 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 10:48:24 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 11:05:59 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 11:11:36 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 11:19:58 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[23-May-2026 12:26:28 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[23-May-2026 12:30:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 12:44:37 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:649
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(649): mysqli_query(Object(mysqli), 'INSERT INTO stu...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 649
+[23-May-2026 12:49:58 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:1083
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(1083): mysqli_query(Object(mysqli), 'UPDATE students...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 1083
+[23-May-2026 12:58:38 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:1083
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(1083): mysqli_query(Object(mysqli), 'UPDATE students...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 1083
+[23-May-2026 12:59:36 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:1083
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(1083): mysqli_query(Object(mysqli), 'UPDATE students...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 1083
+[23-May-2026 13:00:16 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'sunsea2026a@gmail.com' for key 'email' in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php:1083
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php(1083): mysqli_query(Object(mysqli), 'UPDATE students...')
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 1083
+[18-Jul-2026 15:25:08 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[22-Jul-2026 15:14:43 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[31-Jul-2026 10:23:56 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[31-Jul-2026 10:27:24 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:27:24 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:27:26 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:27:26 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:27:53 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:27:53 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:27:58 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:27:58 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:28:03 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:28:03 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:28:15 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:28:15 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:47:12 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:47:12 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:47:21 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:47:21 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:48:08 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:48:08 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:48:10 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:48:10 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:48:11 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:48:11 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[31-Jul-2026 10:50:31 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[31-Jul-2026 10:50:31 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:05:31 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:05:31 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:05:56 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:05:56 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:07:44 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:07:44 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:18:28 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6c241eb5011.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:18:28 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:20:53 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:20:53 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[01-Aug-2026 16:29:15 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[01-Aug-2026 16:29:15 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[02-Aug-2026 13:00:17 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[02-Aug-2026 13:00:17 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[02-Aug-2026 13:12:12 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[02-Aug-2026 13:12:12 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[03-Aug-2026 09:02:04 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[03-Aug-2026 09:02:04 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[03-Aug-2026 12:38:11 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[03-Aug-2026 12:38:11 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[03-Aug-2026 15:39:15 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[03-Aug-2026 15:39:15 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[04-Aug-2026 02:12:00 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[04-Aug-2026 02:12:00 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[04-Aug-2026 02:22:57 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[04-Aug-2026 02:22:57 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[04-Aug-2026 02:23:56 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[04-Aug-2026 02:23:56 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[04-Aug-2026 02:23:57 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 120
+[04-Aug-2026 02:23:57 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:132
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(132): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 132
+[04-Aug-2026 02:24:19 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 123
+[04-Aug-2026 02:24:19 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:135
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(135): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 135
+[04-Aug-2026 02:24:40 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 124
+[04-Aug-2026 02:24:40 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:136
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(136): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 136
+[04-Aug-2026 02:25:10 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 127
+[04-Aug-2026 02:25:10 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:139
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(139): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 139
+[04-Aug-2026 02:25:33 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:25:33 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:140
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(140): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 140
+[04-Aug-2026 02:25:57 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 127
+[04-Aug-2026 02:25:57 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:139
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(139): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 139
+[04-Aug-2026 02:26:35 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 129
+[04-Aug-2026 02:26:35 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:141
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(141): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 141
+[04-Aug-2026 02:26:54 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:26:54 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:142
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(142): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 142
+[04-Aug-2026 02:27:08 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:27:08 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:141
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(141): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 141
+[04-Aug-2026 02:27:28 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:27:28 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:143
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(143): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 143
+[04-Aug-2026 02:27:43 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:27:43 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:142
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(142): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 142
+[04-Aug-2026 02:28:04 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:28:04 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:146
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(146): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 146
+[04-Aug-2026 02:30:07 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 128
+[04-Aug-2026 02:54:25 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 272
+[04-Aug-2026 02:54:25 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:284
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(284): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[04-Aug-2026 02:54:27 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 272
+[04-Aug-2026 02:54:27 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:284
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(284): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 284
+[04-Aug-2026 02:55:22 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:55:22 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:55:41 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:55:41 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:55:53 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:55:53 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:55:59 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:55:59 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:57:16 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:57:16 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:57:29 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:57:29 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:57:30 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:57:30 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:57:45 Asia/Dhaka] PHP Warning:  imagecreatefrompng(): &quot;../upload/certificate/6a6dc87d6f274.jpg&quot; is not a valid PNG file in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 271
+[04-Aug-2026 02:57:45 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: imagesx(): Argument #1 ($image) must be of type GdImage, bool given in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php:283
+Stack trace:
+#0 /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php(283): imagesx(false)
+#1 {main}
+  thrown in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/generate_certificate_pdf.php on line 283
+[04-Aug-2026 02:58:04 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/students.php on line 31
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 90
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 121
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_role" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/inc/header.php on line 154
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_img" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 230
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_name" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 233
+[04-Aug-2026 03:00:17 Asia/Dhaka] PHP Warning:  Undefined array key "$u_email" in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/admin/dashboard.php on line 234
+[06-Aug-2026 11:20:59 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[06-Aug-2026 11:21:55 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[11-Aug-2026 18:46:08 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[11-Aug-2026 18:48:07 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[11-Aug-2026 18:49:29 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[12-Aug-2026 18:12:30 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[21-Aug-2026 16:57:05 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[02-Sep-2026 18:05:30 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[05-Sep-2026 12:14:12 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[08-Sep-2026 09:14:52 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[08-Sep-2026 09:15:30 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[12-Sep-2026 17:26:58 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Sep-2026 16:58:08 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Sep-2026 16:58:20 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Sep-2026 16:59:31 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Oct-2026 09:31:26 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989
+[14-Oct-2026 14:53:01 Asia/Dhaka] PHP Warning:  Undefined variable $glyphIDtoUni in /home/gttbuaej/certificate.sunseaoverseastrainingcentre.com/vendor/mpdf/mpdf/src/Mpdf.php on line 3989

@@ -1,0 +1,21 @@
+# Composer dependencies are restored with `composer install`.
+/vendor/
+
+# Keep upload folders available for admin-managed files, but don't commit uploads.
+/upload/*
+!/upload/student/
+/upload/student/*
+!/upload/student/.gitkeep
+!/upload/certificate/
+/upload/certificate/*
+!/upload/certificate/.gitkeep
+# Local environment configuration.
+/.env
+/.env.*
+!/.env.example
+
+# Local logs and temporary files.
+*.log
+*.tmp
+*.cache
+/.phpunit.cache/
